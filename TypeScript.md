@@ -6,7 +6,10 @@ Copyright: [https://commons.wikimedia.org/wiki/File:TesseractLogo.png](https://c
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Links](#1-links)
 - [2. TypeScript in 5 minutes](#2-typescript_in_5_minutes)
-- [3. Grunt](#2-grunt)
+- [3. Gruntexample](#3-gruntexample)
+   - [3.1 URL](#21-url)
+   - [3.2 Installation](#21-installation)
+- [4. Bibliography](#4-Bibliography)
 ***
 # 1. Links
 Helpful Links:
@@ -29,5 +32,26 @@ Helpful Links:
 * Troubleshooting: In case this is not working for MS Windows, you might need to add the directory where TypeScript ist installed to your path.
 * Compile: `tsc --version`
 ***
-3. Grunt
+# 3. GruntExample
 Using Grunt you can automatically compile from TypeScript to JavaScript and launch the result in a browser.
+## 3.1 URL
+[Getting Started](https://gruntjs.com/getting-started)
+## 3.2 Installation
+- Change to project folder directory
+- Set up project: `npm init`
+- Install Grunt Command Line Interface (CLI): `npm install -g grunt-cli`
+- Install grunt local into project: `npm install grunt --save-dev`
+- Install `grunt-exec package`: `npm install grunt-exec --save-dev`
+- Install `grunt-contrib-watch package`: `grunt-contrib-watch --save-dev`
+- Create a `GruntFile.js` (See the code example)
+- Run the `grunt` command
+## 3.3 Usage
+- Create a TypeScript file in your project. Make a change and store it.
+- Result: Grunt compiles a JavaScript file automatically.
+***
+# 4. Bibliography
+* Book: `Mastering TypeScript`
+* Publisher: `Packt Publishing`
+* Author: `Nathan Rozentals`
+* Edition: `Second Edition: February 2017`
+
