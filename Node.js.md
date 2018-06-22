@@ -8,4 +8,5 @@
 Download Node.js [here](https://nodejs.org/en/).
 ***
 # 2. NodeJS
-Update to a newer version: `npm i -g npm`.
+- Check version number: `note --version`
+- Update to a newer version: `npm i -g npm`
