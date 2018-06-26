@@ -24,7 +24,7 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
   - [Data Binding in a nutshell](https://blog.thoughtram.io/angular/2016/10/13/two-way-data-binding-in-angular-2.html)
 - Angular Forms:<br>
   - Adding the Angular Forms Module is necessary to add a binded input field
-  - In the `appmodule.ts`
+  - In the `app.module.ts`
     - Import angular forms: 
       ```typescript
         import { FormsModule } from '@angular/forms';
@@ -38,7 +38,7 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
       ```
   - [See](https://stackoverflow.com/questions/38892771/cant-bind-to-ngmodel-since-it-isnt-a-known-property-of-input)<br>
 - MVC:<br>
-  - File `appcomponent.html` with an input an a read-only field<br>    
+  - File `app.component.html` with an input an a read-only field<br>    
   - Add variable to the class file `angular.components.ts`. 
   - Bind the variable as model to the input field
 # 2.3 Tour of Heroes
@@ -50,7 +50,7 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
     ```typescript
     import { FormsModule } from '@angular/forms';
     ```
-  - In the module `TestBed` in function `configureTestingModule` add the `import` for `FormsModule`:<br>
+  - In the module `TestBed` in function `configureTestingModule` add the `imports` section with the import for `FormsModule`:<br>
     ```typescript
      TestBed.configureTestingModule({
         declarations: [
