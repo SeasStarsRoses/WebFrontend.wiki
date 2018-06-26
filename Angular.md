@@ -5,7 +5,8 @@
 - [2. Tutorials](#2-typescript_in_5_minutes)
 - [2.1 Quickstart](#21-quickstart)
 - [2.2 MVC](#22-mvc)
-- [2.3 Tour of Heroes](#23-tour-of-heroes)
+- [2.3 Pipes](#22-pipes)
+- [2.4 Tour of Heroes](#24-tour-of-heroes)
 - [3. Testing](#3-testing)
 - [4. Lint](#4-lint)
 ***
@@ -41,7 +42,20 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
   - File `app.component.html` with an input an a read-only field<br>    
   - Add variable to the class file `angular.components.ts`. 
   - Bind the variable as model to the input field
-# 2.3 Tour of Heroes
+# 2.3 Pipes
+- Upper Case
+  - Task: In the mvc exercise make sure the output is uppercase.
+  - Hint: [UpperCase Pipe](https://angular.io/api/common/UpperCasePipe)
+- Current time
+  - Task: Display the current time, for example The current time is `14:49:49` 
+  - Hints: 
+     - [Date Pipe](https://angular.io/api/common/DatePipe)
+     - The date object contains the time
+     - Improvements: The time should be actualized all 10 seconds. Use a button or a JavaScript Time.
+- Maximum Length
+  - Task: Limit the maximum input to 8 characters
+  - Hint: [Maximum Length](https://stackoverflow.com/questions/46829107/angular-2-set-input-max-length-dynamically)
+# 2.4 Tour of Heroes
 [Tour of Heroes](https://angular.io/tutorial)<br>
 # 3. Testing
 - Test you mvc application
@@ -50,7 +64,7 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
     ```typescript
     import { FormsModule } from '@angular/forms';
     ```
-  - In the module `TestBed` in function `configureTestingModule` add the `imports` section with the import for `FormsModule`:<br>
+  - In the module `TestBed` in function `configureTestingModule` add the `imports` block with the import for `FormsModule`:<br>
     ```typescript
      TestBed.configureTestingModule({
         declarations: [
