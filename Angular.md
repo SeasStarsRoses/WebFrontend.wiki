@@ -63,5 +63,5 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
     ```
 - Command `npm run test`<br>
 ***
-4. Lint
+# 4. Lint
 Command for tslint style and code quality: `ng lint`
