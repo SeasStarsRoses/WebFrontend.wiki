@@ -47,15 +47,14 @@
 - Upper Case
   - Task: In the mvc exercise make sure the output is uppercase.
   - Hint: [UpperCase Pipe](https://angular.io/api/common/UpperCasePipe)
-- Current time
+- Current time<br>
+![Time output field and button missing](https://github.com/SeasStarsRoses/WebFrontend/blob/master/Angular/my-app/resources/Time.png)
   - Task 1
     - Display the current time, for example The current time is `14:49:49` 
     - Hints: 
       - [Date Pipe](https://angular.io/api/common/DatePipe)
       - The date object contains the time
-  - Task 2:
-     - The time should be actualized all 10 seconds. 
-     - Use a button to [reload](https://www.w3schools.com/jsref/met_loc_reload.asp) the page with JavaScript.
+  - Task 2: Use a button to [reload](https://www.w3schools.com/jsref/met_loc_reload.asp) the page with JavaScript.
 - Maximum Length
   - Task: Limit the maximum input to 8 characters
   - Hint: [Maximum Length](https://stackoverflow.com/questions/46829107/angular-2-set-input-max-length-dynamically)
