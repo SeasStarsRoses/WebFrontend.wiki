@@ -6,6 +6,7 @@
 - [2.1 Quickstart](#21-quickstart)
 - [2.2 MVC](#22-mvc)
 - [2.3 Tour of Heroes](#23-tour-of-heroes)
+- [3. Testing](#3-testing)
 ***
 # 1. Angular
 [Angular Docs](https://angular.io/docs/)
@@ -23,13 +24,48 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
 - Angular Forms:<br>
   - Adding the Angular Forms Module is necessary to add a binded input field
   - In the `appmodule.ts`
-    - Import angular forms: `import { FormsModule } from '@angular/forms';`
-    - In the `NgModule` section `imports` add `FormsModule`
+    - Import angular forms: 
+      ```typescript
+        import { FormsModule } from '@angular/forms';
+      ```
+    - In the `NgModule` section `imports` add `FormsModule`:<br>
+      ```typescript
+       imports: [
+         BrowserModule,
+         FormsModule
+       ],
+      ```
   - [See](https://stackoverflow.com/questions/38892771/cant-bind-to-ngmodel-since-it-isnt-a-known-property-of-input)<br>
 - MVC:<br>
   - File `appcomponent.html` with an input an a read-only field<br>    
   - Add variable to the class file `angular.components.ts`. 
   - Bind the variable as model to the input field
 # 2.3 Tour of Heroes
-Tour of Heroes<br>
-https://angular.io/tutorial<br>
+[Tour of Heroes](https://angular.io/tutorial)<br>
+# 3. Testing
+- Test you mvc application
+- In the `app.components.spec.ts`
+  - add the import statement for `FormsModule`:<br>
+    ```typescript
+    import { FormsModule } from '@angular/forms';
+    ```
+  - In the module `TestBed` in function `configureTestingModule` add the `import` for `FormsModule`:<br>
+    ```typescript
+     TestBed.configureTestingModule({
+        declarations: [
+          AppComponent
+        ],
+        imports: [
+          FormsModule
+        ]
+    }).compileComponents();
+    ```
+- Command `npm run test`<br>
+
+
+
+
+
+
+
+
