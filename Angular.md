@@ -7,6 +7,7 @@
 - [2.2 MVC](#22-mvc)
 - [2.3 Tour of Heroes](#23-tour-of-heroes)
 - [3. Testing](#3-testing)
+- [4. Lint](#4-lint)
 ***
 # 1. Angular
 [Angular Docs](https://angular.io/docs/)
@@ -61,11 +62,6 @@ Work through the [quickstart tutorial](https://angular.io/guide/quickstart)<br>
     }).compileComponents();
     ```
 - Command `npm run test`<br>
-
-
-
-
-
-
-
-
+***
+4. Lint
+Command for tslint style and code quality: `ng lint`
