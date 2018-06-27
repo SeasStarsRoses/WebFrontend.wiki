@@ -73,6 +73,7 @@
   - Write a function `public calculatePrimeNumbers()` with no parameters and no return values. The function shall print all prime numbers between `1` and `10` to the console.
   - Write the prime numbers to a string variable 
   - Write the string variable to an output field in the html file
+- Button: Used the (click) from Angular 2 instead of ng-click from Angular 1 as described [here](https://angularjs.de/artikel/angular2-output-events/).
 - List
   - Task: Create a list of type numbers. Store the prime numbers into the list. Show the list on the screen with one number per line.
   - Hint: Use [ngFor](https://v2.angular.io/docs/ts/latest/api/common/index/NgFor-directive.html)
