@@ -65,13 +65,17 @@
   - Task: Limit the maximum input to 8 characters
   - Hint: [Maximum Length](https://stackoverflow.com/questions/46829107/angular-2-set-input-max-length-dynamically)
 ## 2.4 Prime Numbers
-- Screenshot<br>
-  ![MVC pic missing](https://github.com/SeasStarsRoses/WebFrontend/blob/master/Angular/my-app/resources/PrimeNumbers.png)<br>
+- Screenshots<br>
+  - ![MVC pic missing](https://github.com/SeasStarsRoses/WebFrontend/blob/master/Angular/my-app/resources/PrimeNumbers.png)<br>
+  - ![MVC pic missing](https://github.com/SeasStarsRoses/WebFrontend/blob/master/Angular/my-app/resources/primeList.png)<br>
 - Task:<br>
   - Write a function `public isPrimeNumber(candidate: number)`. When `candidate` is a prime number, then the function shall return `true`, otherwise `false`.
   - Write a function `public calculatePrimeNumbers()` with no parameters and no return values. The function shall print all prime numbers between `1` and `10` to the console.
   - Write the prime numbers to a string variable 
   - Write the string variable to an output field in the html file
+- List
+  - Task: Create a list of type numbers. Store the prime numbers into the list. Show the list on the screen with one number per line.
+  - Hint: Use [ngFor](https://v2.angular.io/docs/ts/latest/api/common/index/NgFor-directive.html)
 - Run unit tests
 - Run tslint 
 ## 2.5 Tour of Heroes
