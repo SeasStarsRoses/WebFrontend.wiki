@@ -77,6 +77,13 @@
 - List
   - Task: Create a list of type numbers. Store the prime numbers into the list. Show the list on the screen with one number per line.
   - Hint: Use [ngFor](https://v2.angular.io/docs/ts/latest/api/common/index/NgFor-directive.html)
+- `ngIf`
+  - Task: Write a function isEven(number) :boolean with a number as parameter that returns a boolean: `true` when number is even, `false` when odd:
+    ```typescript
+       public isEven(value: number): boolean
+    ```
+  - Use the `ngIf` directive to show only the even prime numbers, which is the number `2` only.
+  - See: [ngIf](https://angular.io/api/common/NgIf)
 - Run unit tests
 - Run tslint 
 ## 2.5 Tour of Heroes
