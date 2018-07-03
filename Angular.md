@@ -12,7 +12,7 @@
 - [4. Lint](#4-lint)
 ***
 # 1. Angular
-- ![Angular Logo from Google with Creative Commons CC 4.0 License](https://angular.io/assets/images/logos/angular/angular.svg)
+<img src="https://angular.io/assets/images/logos/angular/angular.svg" align="middle" height="100" width="100"><br>
 - [Angular Docs](https://angular.io/docs/)
 - `var` and `let`: In Angular you can declare your variables with `var` or `let`. `var` has function scope. `let` has block scope. In many cases `let` is more appropriate, for example you can declare it within a `for` loop.
 ***
